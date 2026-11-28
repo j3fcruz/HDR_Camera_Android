@@ -1,0 +1,5 @@
+== TSan test_finish ==
+run exit=0
+170 checks, 0 failed
+race warnings: 0
+exit=0

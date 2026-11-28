@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "publisher": "PatronHubDevs IT Services",
+  "appName": "PatronHubDevs HDR Camera",
+  "packageId": "com.patronhubdevs.intelligenthdr",
+  "versionName": "2026.11.26.5",
+  "versionCode": 26112605,
+  "apkFile": "patronhub-hdr-camera-SIMULATED.apk",
+  "apkSha256": "c8edb4505e25840153d0457f52f74b3de4ea22df3d6508c453d7133d6daa344a",
+  "signingCertSha256": "abababababababababababababababababababababababababababababababab",
+  "buildTimestampUtc": "2026-11-26T03:08:57Z",
+  "channel": "simulated-test"
+}

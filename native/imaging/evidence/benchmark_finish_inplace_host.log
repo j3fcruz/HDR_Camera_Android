@@ -1,0 +1,6 @@
+host x86-64, g++ -O2, nproc=1; synthetic scene; each stage in its own process; 'frame' = one w*h*3 float buffer
+denoise_ip  12.0 MP threads=1 (hw=1):    2359 ms | RSS input-only  141 MB -> peak  198 MB (stage adds   57 MB = 0.4x one 3-channel float frame)
+tonemap_ip  12.0 MP threads=1 (hw=1):    1181 ms | RSS input-only  141 MB -> peak  233 MB (stage adds   92 MB = 0.7x one 3-channel float frame)
+sharpen_ip  12.0 MP threads=1 (hw=1):     397 ms | RSS input-only  141 MB -> peak  233 MB (stage adds   92 MB = 0.7x one 3-channel float frame)
+finish_ip  12.0 MP threads=1 (hw=1):    4167 ms | RSS input-only  141 MB -> peak  233 MB (stage adds   92 MB = 0.7x one 3-channel float frame)
+finish    12.0 MP threads=1 (hw=1):    4547 ms | RSS input-only  141 MB -> peak  370 MB (stage adds  229 MB = 1.7x one 3-channel float frame)

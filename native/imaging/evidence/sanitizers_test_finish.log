@@ -1,0 +1,4 @@
+== ASan+UBSan test_finish ==
+build exit=0
+170 checks, 0 failed
+exit=0

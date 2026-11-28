@@ -1,0 +1,5 @@
+host x86-64, g++ -O2, nproc=1 (no multi-core scaling measurable here)
+3.0 MP x3 frames, threads=1 (hw=1): fuse ok=1 477 ms | RSS before fuse 141 MB, peak after 174 MB (fuse adds 33 MB incl. 144MB-class output) | ghost=0.0000 shifts(0,0)(0,0)(0,0)
+3.0 MP x3 frames, threads=4 (hw=1): fuse ok=1 493 ms | RSS before fuse 141 MB, peak after 174 MB (fuse adds 33 MB incl. 144MB-class output) | ghost=0.0000 shifts(0,0)(0,0)(0,0)
+12.0 MP x3 frames, threads=1 (hw=1): fuse ok=1 1448 ms | RSS before fuse 553 MB, peak after 620 MB (fuse adds 67 MB incl. 144MB-class output) | ghost=0.0000 shifts(0,0)(0,0)(0,0)
+  tonemap 1344 ms, peak RSS now 1018 MB

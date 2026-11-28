@@ -1,0 +1,5 @@
+== ARMv7 hard-float + NEON (armeabi-v7a), static, qemu-user emulation test_finish ==
+build exit=0
+  neon_enabled=1
+165 checks, 0 failed
+exit=0

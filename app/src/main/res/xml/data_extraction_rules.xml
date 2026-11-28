@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+ (API 31+): nothing is backed up and nothing is copied on device-to-device transfer.
+     The app stores only settings and a job log; the photos live in shared Pictures and are the user's to back up. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root"/><exclude domain="file"/><exclude domain="database"/><exclude domain="sharedpref"/><exclude domain="external"/>
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="root"/><exclude domain="file"/><exclude domain="database"/><exclude domain="sharedpref"/><exclude domain="external"/>
+    </device-transfer>
+</data-extraction-rules>

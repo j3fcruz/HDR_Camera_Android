@@ -1,0 +1,6 @@
+== JNI shim vs OpenJDK jni.h ==
+x86-64 compile exit=0
+aarch64 compile exit=0
+aarch64 shared lib exit=0
+aarch64 exported JNI symbols: 7
+LOAD align=0x4000

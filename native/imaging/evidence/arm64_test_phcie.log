@@ -1,0 +1,4 @@
+== AArch64 (static, qemu-user emulation) test_phcie ==
+build exit=0
+152 checks, 0 failed
+exit=0

@@ -1,0 +1,41 @@
+# Version catalog. Every version carries its provenance — nothing here is a silent guess.
+#   [verified]  read from an official page during M0 (see docs/M0_VERSION_MATRIX.md)
+#   [candidate] a real release that is NOT verified as the latest or as compatible with the rest.
+#               Confirm/update with:  powershell -File scripts\resolve_versions.ps1   then edit this file.
+[versions]
+# Pruned in rev 13: Room, WorkManager, DataStore, LiteRT, KSP, lifecycle-compose and camera-extensions were declared but used by no module. Re-add with a version check when a module needs them.
+agp = "9.2.0"                  # [verified] AGP 9.2.0 release notes (Apr 2026); requires Gradle >= 9.4.1. A later 9.x may exist.
+kotlin = "2.2.10"              # [verified] AGP 9 built-in Kotlin floor (KGP 2.2.10). Compose-compiler plugin and kotlin-jvm must match the KGP AGP uses.
+camerax = "1.6.2"              # [verified] stable on developer.android.com/jetpack/androidx/releases/camera
+composeBom = "2026.08.00"      # [verified] a published stable BOM; the BOM matching Compose 1.12.1 was not identified.
+ndk = "28.2.13676358"          # [verified] AGP 9.0 default NDK (r28c); LiteRT needs >= r26a.
+cmake = "3.22.1"               # [candidate] SDK-manager CMake; native/imaging requires >= 3.22.
+compileSdk = "37"              # [verified by first real build] Compose 1.12.0 (BOM 2026.08.00) AARs require compileSdk >= 37; AGP 9.2 supports up to API 37.
+targetSdk = "36"               # [candidate] independent of compileSdk; raise per Play Console requirements.
+activityCompose = "1.10.1"     # [candidate]
+navigation = "2.9.0"           # [candidate]
+coroutines = "1.10.2"          # [candidate]
+coreKtx = "1.16.0"             # [candidate]
+junit = "4.13.2"               # [candidate] long-stable JUnit 4 release
+
+[libraries]
+androidx-compose-bom = { module = "androidx.compose:compose-bom", version.ref = "composeBom" }
+androidx-compose-ui = { module = "androidx.compose.ui:ui" }
+androidx-compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
+androidx-compose-foundation = { module = "androidx.compose.foundation:foundation" }
+androidx-compose-material3 = { module = "androidx.compose.material3:material3" }
+androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activityCompose" }
+androidx-navigation-compose = { module = "androidx.navigation:navigation-compose", version.ref = "navigation" }
+androidx-camera-core = { module = "androidx.camera:camera-core", version.ref = "camerax" }
+androidx-camera-camera2 = { module = "androidx.camera:camera-camera2", version.ref = "camerax" }
+androidx-camera-lifecycle = { module = "androidx.camera:camera-lifecycle", version.ref = "camerax" }
+androidx-camera-view = { module = "androidx.camera:camera-view", version.ref = "camerax" }
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+junit = { module = "junit:junit", version.ref = "junit" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

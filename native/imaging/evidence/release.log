@@ -1,0 +1,12 @@
+== x86-64 Release (CMake+Ninja, -Wall -Wextra -Wpedantic) ==
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+cmake version 3.28.3
+configure exit=0
+build exit=0 warnings=0
+    Start 2: phcie_finish_tests
+2/2 Test #2: phcie_finish_tests ...............   Passed    0.15 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.79 sec
+ctest exit=0
